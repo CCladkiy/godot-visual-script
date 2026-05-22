@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://test/TestScene04_PlayerDamage.gd" id="1_ts04"]
+[ext_resource type="Script" path="res://test/Player.gd" id="2_player"]
+
+[node name="TestScene04_PlayerDamage" type="Node"]
+script = ExtResource("1_ts04")
+
+[node name="Player" type="Node" parent="."]
+script = ExtResource("2_player")
+hp = 10
